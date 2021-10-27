@@ -12,4 +12,4 @@ Daarna ga ik voor elk object in de dataset op zoek naar de key "Wat is je favori
 
 De splitString variabel geef ik mee als parameter voor een functie die de data omzet naar allemaal paragraphs zodat deze op het document te zien zijn.
 
-<img src="https://user-images.githubusercontent.com/15923433/139137847-fc36c265-c6ce-44c3-a56f-5e31976a02ba.png" alt="display function" width="500"
+<img src="https://user-images.githubusercontent.com/15923433/139137847-fc36c265-c6ce-44c3-a56f-5e31976a02ba.png" alt="display function" width="500"/>
