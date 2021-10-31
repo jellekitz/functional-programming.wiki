@@ -1,1 +1,1 @@
-test
+Ook vandaag ben ik bezig geweest met de filter functie. Deze wil me tot heden niet echt lukken. Zoals ik het nu voor me zie moet ik eerst het id van de button bepalen. Dus als er op de button cats word geklikt dan moet ik het id krijgen en in me displayData functie stoppen. Gek genoeg krijg ik het niet voor elkaar mijn data te returnen buiten de forEach.
