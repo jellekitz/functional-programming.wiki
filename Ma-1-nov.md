@@ -2,7 +2,7 @@ Vandaag zijn we begonnen met het onderzoeken van verschillende API's die we zoud
 
 ## Nog even tweaken met de filter functie
 
-Ik kon het niet laten dus ook vandaag ben ik verder gegaan met de functie. Deze keer ben ik helemaal overnieuw begonnen met schrijven. Ik kwam een stuk verder dit keer omdat ik ipv twee aparte functies één functie geschreven heb. Ik ben ver gekomen mar het werkt nog niet naar behoren, daarom heb ik er voor gekozen het voor nu even te laten.
+Ik kon het niet laten dus ook vandaag ben ik verder gegaan met de functie. Deze keer ben ik helemaal overnieuw begonnen met schrijven. Ik kwam een stuk verder dit keer omdat ik ipv twee aparte functies één functie geschreven heb. Ik ben ver gekomen maar het werkt nog niet naar behoren, daarom heb ik er voor gekozen het voor nu even te laten.
 
 ## Nieuwe API inladen
 
