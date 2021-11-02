@@ -1,4 +1,4 @@
-Vandaag zijn we begonnen met het onderzoeken van verschillende API's die we zouden kunnen gebruiken voor ons eindproduct. Ik heb gekozen voor TheCocktailDB API](https://www.thecocktaildb.com/). Deze API is gratis en heeft een aantal gratis endpoints die je kan gebruiken. Ik heb gekozen voor de endpoint "List all cocktails by first letter".
+Vandaag zijn we begonnen met het onderzoeken van verschillende API's die we zouden kunnen gebruiken voor ons eindproduct. Ik heb gekozen voor [TheCocktailDB API](https://www.thecocktaildb.com/). Deze API is gratis en heeft een aantal gratis endpoints die je kan gebruiken. Ik heb gekozen voor de endpoint "List all cocktails by first letter".
 
 ## Nog even tweaken met de filter functie
 
