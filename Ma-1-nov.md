@@ -40,4 +40,10 @@ In deze functie geef ik de data die ik uit de API fetch mee als parameter. Vervo
 
 <img src="https://user-images.githubusercontent.com/15923433/139872908-13e85a3f-bd3b-40d7-9f64-be12cd84ca3b.png" alt="makeLowerCase" width="500" />
 
+**capitalize**
+
+In deze functie pak ik de eerste letter van de zin en maak ik hier een makeUpperCase van om deze vervolgens aan het begin van  het resterende deel van de string te plakken. Eigenlijk was deze functie niet nodig omdat de data van de dataset al behoorlijk clean is en al voorzien is van hoofdletters. Maar mocht je een andere dataset inladen dan werkt deze wel. Ik heb nu heel omslachtig eerst alles omgezet naar lower case om het vervolgens weer een hoofdletter te geven ;), maar een goede oefening was het zeker!
+
+<img src="https://user-images.githubusercontent.com/15923433/139875200-d6f4e515-f84e-4b5d-975e-319cf9a127db.png" alt="capitalize" width="500" />
+
 
