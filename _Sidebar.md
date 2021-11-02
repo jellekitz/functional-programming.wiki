@@ -19,3 +19,4 @@
 ### Week 2
 
 - [Ma 1 nov](https://github.com/jellekitz/functional-programming/wiki/Ma-1-nov)
+- [Di 2 nov](https://github.com/jellekitz/functional-programming/wiki/Di-2-nov)
