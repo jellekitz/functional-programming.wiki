@@ -12,11 +12,11 @@ Na de presentatie van de API's ben ik aan de slag gegaan met het zoeken naar een
 
 Toen ik de code van de API in de browser zag dacht ik... "Okay, en nu...". Voordat ik ben begonnen met de data te fetchen wilde ik eerst even een overzicht creëren zodat ik een beter beeld krijg van de data voordat ik het ga manipuleren. Ik heb een tooltje gevonden die de JSON opschoont naar een logische structuur zoals we hem kennen, een soort van beautifier. Dit ziet er als volgt uit:
 
-<img src="https://user-images.githubusercontent.com/15923433/139830686-e2433768-2a78-417f-8b31-2b53144b26d3.png" alt="JSON-formatted" />
+<img src="https://user-images.githubusercontent.com/15923433/139830686-e2433768-2a78-417f-8b31-2b53144b26d3.png" alt="JSON-formatted" width="700" />
 
 En zo zag het eruit:
 
-<img src="https://user-images.githubusercontent.com/15923433/139831121-de4bf7e0-7cc0-4a88-8e7f-0c8213dfb3fa.png" alt="JSON-notFormatted" />
+<img src="https://user-images.githubusercontent.com/15923433/139831121-de4bf7e0-7cc0-4a88-8e7f-0c8213dfb3fa.png" alt="JSON-notFormatted" width="700" />
 
 Toch een hele verbetering ten opzichte van hoe het was.
 
@@ -28,8 +28,16 @@ Hieronder fetch ik de data van de API binnen mijn project. Je ziet dat ik de dat
 ```
 Vervolgens ga ik met de data aan de slag. Vanaf hier kan ik deze dus beïnvloeden. Dit doe ik dmv logs, functions etc.
 
-<img src="https://user-images.githubusercontent.com/15923433/139834033-fa2323ec-b7d6-4402-a082-319af90081b1.png" alt="Fetch" />
+<img src="https://user-images.githubusercontent.com/15923433/139834033-fa2323ec-b7d6-4402-a082-319af90081b1.png" alt="Fetch" width="500" />
 
 ### Cleaning functions
+
+Nadat ik de data binnen heb gehaald, ben ik bezig geweest met het schrijven van functies volgens het principe ["functional programming"](https://github.com/jellekitz/functional-programming/wiki/Functional-programming). Bij de opdracht van vorige week heb ik dus al een aantal functies geschreven en kon ik dus hergebruiken. Ik zal niet alle functies doorlichten maar het is misschien wel leuk om er één of twee uit te lichten.
+
+**makeLowerCase**
+
+In deze functie geef ik de data die ik uit de API fetch mee als parameter. Vervolgens return ik gelijk die data met als method toLowerCase() die alle letters omzet naar lower case.
+
+<img src="https://user-images.githubusercontent.com/15923433/139872908-13e85a3f-bd3b-40d7-9f64-be12cd84ca3b.png" alt="makeLowerCase" width="500" />
 
 
