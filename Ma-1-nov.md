@@ -6,4 +6,10 @@ Ik kon het niet laten dus ook vandaag ben ik verder gegaan met de functie. Deze 
 
 ## Nieuwe API inladen
 
-Na de presentatie van de API's ben ik aan de slag gegaan met het zoeken naar een nieuwe API, maar stiekem had ik al iets leuks gevonden
+Na de presentatie van de API's ben ik aan de slag gegaan met het zoeken naar een nieuwe API, maar stiekem had ik al iets leuks gevonden ik heb namelijk gekozen voor de thecocktaildb API. Deze API heeft verschillende soorten gratis endpoints die je kunt gebruiken. Ik heb gekozen voor de endpoint: "List all cocktails by first letter", hiermee kan ik alle cocktails uit de API ophalen.
+
+### Hoe te beginnen?
+
+Toen ik de code van de API in de browser zag dacht ik... "Okay, en nu...". Voor dat ik ben begonnen met de data te fetchen wilde ik eerst even een overzicht creëren zodat ik een beter beeld krijg van de data voordat ik het ga manipuleren. Ik heb een tooltje gevonden die de JSON opschoont naar een logische structuur zoals we hem kennen, een soort van beautifier. Dit ziet er uit als volgt:
+
+<img src="" alt="" />
