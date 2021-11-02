@@ -22,6 +22,13 @@ Toch een hele verbetering ten opzichte van hoe het was.
 
 ### Fetch API
 
-Hieronder fetch ik de data van de API binnen mijn project. Je ziet dat ik de data log en een paar functies oproep. Die functies benoem ik later.
+Hieronder fetch ik de data van de API binnen mijn project. Je ziet dat ik de data log en een paar functies oproep. Die functies benoem ik later. Ik haal dus de data op dmv fetch, als de fetch completed is dan zet zet ik de JSON om naar een javascript object:
+```
+.then((result) => result.json())
+```
+Vervolgens ga ik met de data aan de slag. Vanaf hier kan ik deze dus beïnvloeden. Dit doe ik dmv logs, functions etc, daar ga ik zo meer over vertellen.
 
 <img src="https://user-images.githubusercontent.com/15923433/139834033-fa2323ec-b7d6-4402-a082-319af90081b1.png" alt="Fetch" />
+
+### Cleaning functions
+
