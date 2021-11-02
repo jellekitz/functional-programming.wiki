@@ -1,5 +1,7 @@
 # Sidebar
 
+- [Overzicht](https://github.com/jellekitz/functional-programming/wiki/home)
+
 ## Documentatie
 
 - [Functional programming](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
