@@ -1,6 +1,12 @@
 # Sidebar
 
-## Week 1
+## Documentatie
+
+- [Functional programming](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
+
+## Logboek
+
+### Week 1
 
 - [Ma 25 okt](https://github.com/jellekitz/functional-programming/wiki/Ma-25-okt)
 - [Di 26 okt](https://github.com/jellekitz/functional-programming/wiki/Di-26-okt)
@@ -8,6 +14,6 @@
 - [Do 28 okt](https://github.com/jellekitz/functional-programming/wiki/Do-28-okt)
 - [Vr 29 okt](https://github.com/jellekitz/functional-programming/wiki/Vr-29-okt)
 
-## Week 2
+### Week 2
 
 - [Ma 1 nov](https://github.com/jellekitz/functional-programming/wiki/Ma-1-nov)
