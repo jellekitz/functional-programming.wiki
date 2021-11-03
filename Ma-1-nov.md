@@ -46,4 +46,20 @@ In deze functie pak ik de eerste letter van de zin en maak ik hier een makeUpper
 
 <img src="https://user-images.githubusercontent.com/15923433/139875200-d6f4e515-f84e-4b5d-975e-319cf9a127db.png" alt="capitalize" width="500" />
 
+### Display function
 
+In eerste instantie ben ik bezig geweest met het maken van losse functies voor een render function. Hieronder zie je zo'n voorbeeld van een functie die een titel omzet tot een html element met de data in dat element. Dit werkte een tijdje heel goed totdat ik het wilde stylen.
+
+<img src="https://user-images.githubusercontent.com/15923433/140091630-777e9370-ad87-4f85-a5d0-34e0d247cbb4.png" alt="displayFunction1" width="500" />
+
+Ik besloot daarna een functie te schrijven waar alle elementen in samenkomen. Dit wilde ik in eerste instantie niet doen omdat ik bang was dat dit tegen de regel van functional programming gaat.
+
+<img src="https://user-images.githubusercontent.com/15923433/140091498-9cd6f1e6-db15-40bd-aef2-7fe36aaced6a.png" alt="displayFunction2" width="500" />
+
+Toen ik de functie had omgeschreven merkte ik al gauw tijdens het stylen dat dit helemaal niks had opgelost... Er moest nog een container omheen. Het voelde allemaal ook heel omslachtig dus ik ben terug naar de tekentafel gegaan om te kijken wat voor soorten oplossingen er zijn.
+
+<img src="https://user-images.githubusercontent.com/15923433/140091509-e8838ff0-5af3-4b18-b641-f84c6d5a8c7a.png" alt="displayFunction3" width="500" />
+
+Uiteindelijk kwam ik op deze functie. Ik geef de data die ik wil meegeven mee als parameter. Ik pak vervolgens de section.container om daar vervolgens een article in te zetten met als class "cocktail". vervolgens stop ik de gegeven data in variabelen om ze later op te roepen op hun plek in de html elementen die ik vervolgens return.
+
+Ook heb ik in deze functie verwerkt dat als het label "geen" bevat in de string, ik een andere class mee geef aan het label, dit zie je goed terug in het uiteindelijke resultaat.
