@@ -12,4 +12,9 @@ Alle inzichten staan genoteerd in de pdf die je hieronder kunt vinden. In dit do
 
 [Dataset opmerkingen.pdf](https://github.com/jellekitz/functional-programming/files/7467363/Dataset.opmerkingen.pdf)
 
+## Check-out
+
+* **Vandaag** hebben we dus kennis gemaakt met het vak, docenten en je support group
+* **Morgen** gaan we aan de slag met het opschonen van de data, maar eerst krijgen we een kleine recap over JavaScript.
+
 
