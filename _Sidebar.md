@@ -5,6 +5,7 @@
 ## Documentatie
 
 - [Functional programming](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
+- [Const of Let?](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
 
 ## Logboek
 
@@ -20,3 +21,6 @@
 
 - [Ma 1 nov](https://github.com/jellekitz/functional-programming/wiki/Ma-1-nov)
 - [Di 2 nov](https://github.com/jellekitz/functional-programming/wiki/Di-2-nov)
+- [Wo 3 nov](https://github.com/jellekitz/functional-programming/wiki/Wo-3-nov)
+- [Do 4 nov](https://github.com/jellekitz/functional-programming/wiki/Do-4-nov)
+- [Vr 5 nov](https://github.com/jellekitz/functional-programming/wiki/Vr-5-nov)
