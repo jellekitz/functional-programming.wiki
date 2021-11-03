@@ -29,3 +29,8 @@ Ook bij een import zijn er meerdere mogelijkheden. Zo kan je een hele module imp
 ### Import multiple exports from module
 
 <img src="https://user-images.githubusercontent.com/15923433/140084323-d018ad95-29f6-4dab-b389-098f393927a9.png" alt="multiple" width="500" />
+
+## Bronnen
+
+* [export - JavaScript | MDN. (2021, 13 september). Developer.Mozilla. Geraadpleegd op 3 november 2021, van](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
+* [import - JavaScript | MDN. (2021, 8 augustus). Developer.Mozilla. Geraadpleegd op 3 november 2021, van](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
