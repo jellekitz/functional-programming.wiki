@@ -63,3 +63,7 @@ Toen ik de functie had omgeschreven merkte ik al gauw tijdens het stylen dat dit
 Uiteindelijk kwam ik op deze functie. Ik geef de data die ik wil meegeven mee als parameter. Ik pak vervolgens de section.container om daar vervolgens een article in te zetten met als class "cocktail". vervolgens stop ik de gegeven data in variabelen om ze later op te roepen op hun plek in de html elementen die ik vervolgens return.
 
 Ook heb ik in deze functie verwerkt dat als het label "geen" bevat in de string, ik een andere class mee geef aan het label, dit zie je goed terug in het uiteindelijke resultaat.
+
+## Check-out
+* **Vandaag** heb ik de opdracht enquete survey omgezet naar de eindopdracht. Verder heb ik een aantal functies erbij geschreven en gerefactored.
+* **Morgen** wil ik een begin maken aan het stylen van de eindopdracht.
