@@ -26,3 +26,7 @@ De rest van de files zijn opgedeeld in:
 * Sanitize/cleaning functions
 * Render function
 * Fetch
+
+## Peer review Ravi
+
+...
