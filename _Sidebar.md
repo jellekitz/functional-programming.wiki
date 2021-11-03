@@ -24,3 +24,7 @@
 - [Wo 3 nov](https://github.com/jellekitz/functional-programming/wiki/Wo-3-nov)
 - [Do 4 nov](https://github.com/jellekitz/functional-programming/wiki/Do-4-nov)
 - [Vr 5 nov](https://github.com/jellekitz/functional-programming/wiki/Vr-5-nov) 🔚 
+
+## Rubric
+
+- [Rubric](httpsL//github.com/jellekitz/functional-programming/wiki/rubric)
