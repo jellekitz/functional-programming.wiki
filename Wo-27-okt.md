@@ -2,7 +2,7 @@ Vandaag ben ik begonnen met het omzetten van simpele logs naar functies zodat je
 
 <img src="https://user-images.githubusercontent.com/15923433/139033723-ec8db12e-b2f9-4a12-abb7-d9dcf98ae2b8.png" alt="before" width="500"/>
 
-Hieronder zie je een aantal aparte functies die ieder een stukje data opschonen. De eerste functie maakt van alle hoofdletters een kleine letter. De tweede functie verwijderd alles na een spatie, dit heb ik gedaan omdat sommige values vanuit de dataset twee dieren bevatte.
+Hieronder zie je een aantal aparte functies die ieder een stukje data opschonen. De eerste functie maakt van alle hoofdletters een kleine letter. De tweede functie verwijderd alles na een spatie, dit heb ik gedaan omdat sommige values vanuit de dataset twee dieren bevatten.
 
 <img src="https://user-images.githubusercontent.com/15923433/139036718-43e4111e-ee23-4061-bfd1-afac6e3557dc.png" alt="functions" width="500"/>
 
