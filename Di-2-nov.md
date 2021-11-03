@@ -7,3 +7,7 @@ Na het onderzoek ben ik verder gegaan met het stylen van de eindopdracht. Hieron
 <img src="https://user-images.githubusercontent.com/15923433/140099694-ef5c679f-bd1b-4c4a-801a-41c5707ffdc4.png" width="500" />
 
 <img src="https://user-images.githubusercontent.com/15923433/140099726-786f7da5-5c53-416b-a302-71ccf63acc06.png" width="500" />
+
+## Check-out
+* **Vandaag** ben ik bezig geweest met stylen.
+* **Morgen** ga ik me wiki opschonen en aanvullen waar nodig. Ook zal ik nog even kijken naar de readme.
