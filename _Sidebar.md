@@ -6,7 +6,7 @@
 
 - [Functional programming](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
 - [Const of Let?](https://github.com/jellekitz/functional-programming/wiki/Const-of-Let%3F)
-- [fetch](https://github.com/jellekitz/functional-programming/wiki/Fetch)
+- [Fetch](https://github.com/jellekitz/functional-programming/wiki/Fetch)
 
 ## Logboek 📖
 
