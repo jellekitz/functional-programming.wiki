@@ -5,7 +5,7 @@
 ## Documentatie
 
 - [Functional programming](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
-- [Const of Let?](https://github.com/jellekitz/functional-programming/wiki/Functional-programming)
+- [Const of Let?](https://github.com/jellekitz/functional-programming/wiki/Const-of-Let%3F)
 
 ## Logboek
 
