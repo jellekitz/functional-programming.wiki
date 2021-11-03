@@ -2,4 +2,8 @@ Vandaag was een pittige, maar vooral ook een productieve dag! In de ochtend hebb
 
 Wat me ook absoluut is bijgebleven is het te werk gaan met modules om je code overzichtelijk te houden. Een hele fijne manier van werken, mits je weet wat je aan het doen bent. Ik ben daarom als eerste even [onderzoek](https://github.com/jellekitz/functional-programming/wiki/Modules) wezen doen hoe dat nou precies werkt met die modules.
 
-Na het onderzoek ben ik verder gegaan met
+Na het onderzoek ben ik verder gegaan met het stylen van de eindopdracht. Hieronder zie je het resultaat:
+
+<img src="https://user-images.githubusercontent.com/15923433/140099694-ef5c679f-bd1b-4c4a-801a-41c5707ffdc4.png" width="500" />
+
+<img src="https://user-images.githubusercontent.com/15923433/140099726-786f7da5-5c53-416b-a302-71ccf63acc06.png" width="500" />
