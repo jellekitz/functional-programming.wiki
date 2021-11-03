@@ -2,7 +2,7 @@ Vandaag ben ik vooral bezig geweest met het bijwerken van de Wiki. Ook heb ik re
 
 ## Modules
 
-Mijn folder structuur ziet er momenteel zo uit:
+Ik heb mijn folder structuur aangepast op basis van de modules die ik wilde gaan maken, de structuur ziet er momenteel zo uit:
 
 * css
   - style.css
