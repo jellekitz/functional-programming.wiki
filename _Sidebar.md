@@ -27,4 +27,4 @@
 
 ## Rubric
 
-- [Rubric](httpsL//github.com/jellekitz/functional-programming/wiki/rubric)
+- [Rubric](https://github.com/jellekitz/functional-programming/wiki/rubric)
